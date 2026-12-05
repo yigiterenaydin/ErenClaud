@@ -1,0 +1,52 @@
+/* Eren teması — çıkartma / çizgi roman havası: kalın siyah çizgi, sert gölge, canlı renkler.
+   Claude temasıyla aynı değişken adları + birkaç "pop" rengi.
+   Sayfadaki bütün renkler buradan gelir; başka dosyada renk kodu yok. */
+:root {
+  --canvas: #fff4dc;
+  --surface: #ffffff;
+  --sunken: #fff0c9;
+  --line: #1d1b19;
+  --line-strong: #1d1b19;
+
+  --ink: #1d1b19;
+  --ink-2: #34302b;
+  --muted: #5e564c;
+  --faint: #a2968a;
+
+  --sky: #4d9bff;
+  --sky-strong: #1f6fff;
+  --sky-deep: #0d4fc8;
+  --sky-soft: #dbe9ff;
+
+  --sage: #21b46a;
+  --ochre: #f29d00;
+  --brick: #ff5a3c;
+  --dusk: #0097c4;
+  --plum: #f0479b;
+  --teal: #0fae9c;
+
+  --night: #1d1b19;
+  --night-ink: #fbf5e8;
+  --prompt: #b6ff3b;
+  --dot-red: #ff5a3c;
+  --dot-yellow: #ffd23f;
+  --dot-green: #21b46a;
+
+  --on-accent: #ffffff;
+  --shadow: rgba(29, 27, 25, 0.28);
+  --shadow-soft: rgba(29, 27, 25, 0.08);
+  --backdrop: rgba(29, 27, 25, 0.45);
+
+  /* Eren moduna özel */
+  --border-ink: #1d1b19;
+  --pop-lime: #b6ff3b;
+  --pop-pink: #ff4fa3;
+  --pop-orange: #ff7a1a;
+  --pop-blue: #1f6fff;
+  --pop-yellow: #ffd23f;
+  --pop-mint: #6ff0c8;
+
+  --font-sans: "Segoe UI", "Geist", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "Geist Mono", Consolas, ui-monospace, monospace;
+  --font-serif: "Segoe UI Black", "Arial Black", "Segoe UI", system-ui, sans-serif;
+}

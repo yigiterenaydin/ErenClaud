@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claude'un yapabildikleri — Eren'in vitrini</title>
+  <link rel="stylesheet" id="tema" href="css/tema-eren.css">
+  <script>
+    /* Mod seçimi: "eren" (eğlenceli) ya da "claude" (sakin). Seçim tarayıcıda hatırlanır. */
+    (function () {
+      var m = "eren"; try { m = localStorage.getItem("vitrin-mod") || "eren"; } catch (e) {}
+      document.documentElement.dataset.mod = m;
+      document.getElementById("tema").href = "css/tema-" + m + ".css";
+    })();
+  </script>
+  <link rel="stylesheet" href="css/vitrin.css">
+  <link rel="stylesheet" href="css/eren-modu.css">
+</head>
+<body>
+  <header class="ust-bolum">
+    <div class="sar">
+      <div>
+        <div class="logo">
+          <span class="logo-kutu" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><line x1="12" y1="2" x2="12" y2="22"/><line x1="3.3" y1="7" x2="20.7" y2="17"/><line x1="3.3" y1="17" x2="20.7" y2="7"/></svg>
+          </span>
+          <span class="label-mono">claudveEren · vitrin</span>
+        </div>
+        <h1>Claude'un <em>yapabildikleri</em></h1>
+        <p class="giris">Hepsi canlı çalışıyor. Beğendiğin örnekte <strong>Kodu kopyala</strong>'ya bas, bir dosyaya yapıştır, aç. Bu kadar.
+          Kutulardaki her şeyi Claude kodla yaptı: resim yok, video dosyası yok, sadece kod.</p>
+        <p class="eren-slogan sadece-eren">Kopyala. Yapıştır. Herkesi şaşırt. <span>😎</span></p>
+        <div class="sayilar" id="sayilar"></div>
+        <div class="cikartmalar sadece-eren">
+          <span class="cikartma">🔥 39 canlı örnek</span>
+          <span class="cikartma">⚡ tek tıkla kopyala</span>
+          <span class="cikartma">🎮 internetsiz çalışır</span>
+          <span class="cikartma">🎬 video bile yapar</span>
+        </div>
+      </div>
+      <div class="terminal" aria-label="Özet">
+        <div class="noktalar"><i></i><i></i><i></i></div>
+        <p><b>&gt;</b>claude "bana bir vitrin yap"</p>
+        <p><b>&gt;</b><span id="term-satir">örnekler yükleniyor…</span></p>
+        <p><b>&gt;</b>internet: gerekmez (kütüphaneler lib/ içinde)</p>
+        <p><b>&gt;</b>hazır <span class="imlec"></span></p>
+      </div>
+    </div>
+  </header>
+
+  <div class="serit sadece-eren" aria-hidden="true"><div>
+    CSS<b>✦</b>SVG<b>✦</b>CANVAS<b>✦</b>WEBGL<b>✦</b>THREE.JS<b>✦</b>GSAP<b>✦</b>VİDEO<b>✦</b>SES<b>✦</b>KOPYALA = +10 XP<b>✦</b>
+    CSS<b>✦</b>SVG<b>✦</b>CANVAS<b>✦</b>WEBGL<b>✦</b>THREE.JS<b>✦</b>GSAP<b>✦</b>VİDEO<b>✦</b>SES<b>✦</b>KOPYALA = +10 XP<b>✦</b>
+  </div></div>
+
+  <div class="ust-kose">
+    <div class="xp sadece-eren" id="xp" title="Her yeni kopyaladığın örnek +10 XP">
+      <span class="seviye" id="xp-seviye">Sv 1</span><span class="bar"><i id="xp-bar"></i></span><span id="xp-sayi">0 XP</span>
+    </div>
+    <button class="mod-dugme" id="mod-dugme" type="button"></button>
+  </div>
+
+  <nav class="filtre" aria-label="Kategoriler">
+    <div class="sar" id="filtre"></div>
+  </nav>
+
+  <main class="sar" id="vitrin"></main>
+
+  <section class="nasil">
+    <div class="sar">
+      <div class="adim"><strong>1</strong><p><b>Kodu kopyala</b>'ya bas. Kodun tamamı panoya gider.</p></div>
+      <div class="adim"><strong>2</strong><p>Not Defteri'ni aç, yapıştır, <code>deneme.html</code> adıyla kaydet. Çift tıkla, tarayıcıda açılır.</p></div>
+      <div class="adim"><strong>3</strong><p>GSAP ve Three.js örnekleri kopyalanınca kütüphaneyi internetten (CDN) alır. Bu sayfa ise <code>lib/</code> klasöründen çalışır, internetsiz.</p></div>
+      <div class="adim"><strong>4</strong><p>Bir sayıyı ya da rengi değiştir, kaydet, sayfayı yenile. Ne değişti? En iyi öğrenme yolu bu.</p></div>
+    </div>
+  </section>
+
+  <dialog class="buyuk" id="buyuk">
+    <div class="buyuk-ic">
+      <div class="buyuk-ust">
+        <h3 id="buyuk-baslik"></h3>
+        <button class="btn-primary" id="buyuk-kopyala">Kodu kopyala</button>
+        <button class="btn-quiet" id="buyuk-kapat">Kapat</button>
+      </div>
+      <div class="buyuk-govde">
+        <iframe id="buyuk-iframe" title="Büyük önizleme"></iframe>
+        <pre class="kod" id="buyuk-kod"></pre>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/ornekler-1.js"></script>
+  <script src="js/ornekler-2.js"></script>
+  <script src="js/ornekler-3.js"></script>
+  <script src="js/vitrin.js"></script>
+  <script src="js/eren.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+/* Claude teması — sıcak krem zemin, mavi vurgu, kömür yazı.
+   Kaynak: D:\repos\ClaudMerkezMd\claude-renk-duzeni.md
+   Sayfadaki bütün renkler buradan gelir; başka dosyada renk kodu yok.
+   Yeni tema istersen bu dosyayı kopyala, yeni adla kaydet, index.html'deki bağlantıyı değiştir. */
+:root {
+  --canvas: #f4efe6;
+  --surface: #fbf8f2;
+  --sunken: #efe8dc;
+  --line: #e4dacb;
+  --line-strong: #d3c6b3;
+
+  --ink: #211f1c;
+  --ink-2: #45413b;
+  --muted: #736c62;
+  --faint: #a0988b;
+
+  --sky: #6a9bcc;
+  --sky-strong: #356594;
+  --sky-deep: #2a4f78;
+  --sky-soft: #dde8f3;
+
+  --sage: #587a4f;
+  --ochre: #a8781f;
+  --brick: #b0473a;
+  --dusk: #4f6b88;
+  --plum: #85587d;
+  --teal: #3b7470;
+
+  --night: #2a2825;
+  --night-ink: #ede6da;
+  --prompt: #9dbfdf;
+  --dot-red: #e0735a;
+  --dot-yellow: #e3b34f;
+  --dot-green: #8fb573;
+
+  --on-accent: #fbf8f2;
+  --shadow: rgba(33, 31, 28, 0.18);
+  --shadow-soft: rgba(33, 31, 28, 0.05);
+  --backdrop: rgba(33, 31, 28, 0.3);
+
+  --font-sans: "Geist", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Cascadia Mono", Consolas, ui-monospace, monospace;
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+}
